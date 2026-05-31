@@ -1,0 +1,20 @@
+{
+  "name": "vanguardia-juridica-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "reset:seed": "node scripts/reset-seed.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "vanguardia-juridica": "file:.."
+  },
+  "devDependencies": {
+    "vitest": "^3.0.5"
+  }
+}
